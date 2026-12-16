@@ -6,8 +6,8 @@ benchmark: tomorrow's price equals today's. **None of the four beat that benchma
 main finding.
 
 **Tools:** Python (TensorFlow / Keras, scikit-learn, pandas, Matplotlib).
-MSc Data Science group project (Classical Machine Learning, Kingston University, 2025), 4 people.
-This repo reruns the group's four model designs with two fixes (see below), over 3 random seeds each.
+Built for the Classical Machine Learning module of my MSc Data Science at Kingston University (2025).
+This repo reruns the coursework's four model designs with two fixes (see below), over 3 random seeds each.
 
 ![Next-day forecasts against actual, test period](images/test-forecasts.png)
 
@@ -80,3 +80,7 @@ Writes `results.csv` and the charts in `images/`. Training takes a few minutes o
 
 - The validation window spans the 210-day data gap, so some validation windows join prices months apart.
 - Only one feature (the opening price) and one horizon (next day) were tested.
+
+## Credits
+
+Original coursework completed as a team of 4 MSc students at Kingston University.
